@@ -10,7 +10,7 @@ print(next(it))
 
 try:
 	print(next(it))
-exceptStopIteration:
+except StopIteration: 
 	print("没有了")
 
 # ② 用完了就用完了
