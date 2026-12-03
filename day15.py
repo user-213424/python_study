@@ -19,7 +19,7 @@ print(c1())  # Output: 2
 print(c1())  # Output: 3
 c2 = make_counter()
 print(c2())  # Output: 1
-print(c1())  # Output: 2
+print(c1())  # Output: 4
 
 add10 = make_adder(10)
 print(add10(3))  # Output: 13
@@ -28,7 +28,7 @@ def make_funcs():
     fs = []
     for i in range(3):
         fs.append(lambda: i)
-        return fs
+    return fs
 
 
 for f in make_funcs():
